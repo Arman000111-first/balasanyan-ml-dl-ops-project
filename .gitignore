@@ -1,0 +1,14 @@
+.env
+.venv/
+.jupyter-local/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+artifacts/
+mlruns/
+mlartifacts/
+mlflow.db*
+*.pkl
+data/
+.streamlit/secrets.toml
